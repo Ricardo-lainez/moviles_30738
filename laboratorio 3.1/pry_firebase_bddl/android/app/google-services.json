@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "44888838117",
+    "project_id": "chatsito1-38bdc",
+    "storage_bucket": "chatsito1-38bdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44888838117:android:78894400c2ceeb6f4d290c",
+        "android_client_info": {
+          "package_name": "com.company.chatsito1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAHsoij2UOnDQVvrawn3iN6SxXHuXDINE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44888838117:android:e96795652116d8d34d290c",
+        "android_client_info": {
+          "package_name": "com.example.pry_firebase_bddl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAHsoij2UOnDQVvrawn3iN6SxXHuXDINE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

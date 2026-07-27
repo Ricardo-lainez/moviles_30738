@@ -14,6 +14,7 @@ import 'domain/usecase/get_jokes_usecase.dart';
 import 'presentation/viewmodel/joke_viewmodel.dart';
 
 import 'presentation/routes/app_routes.dart';
+import 'theme/app_theme.dart';
 
 void main() {
   // Inyección de dependencias - Pokemones
@@ -52,6 +53,7 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         title: "App de Consumo API",
         debugShowCheckedModeBanner: false,
+        theme: AppTheme.lightTheme,
         initialRoute: "/chuck", // Cambiado a /chuck para que veas el Grid de Chuck Norris al iniciar
         routes: AppRoutes.routes,
       ),

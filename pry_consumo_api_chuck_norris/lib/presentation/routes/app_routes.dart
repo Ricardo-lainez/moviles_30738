@@ -7,7 +7,7 @@ class AppRoutes {
   static Map<String, WidgetBuilder> routes = {
     "/": (context) => HomePage(),
     "/detalle": (context) => DetallePage(),
-    "/chuck": (context) => const JokeGridPage(),
+    "/chuck": (context) => JokeGridPage(),
   };
 
 }
